@@ -1,0 +1,43 @@
+# Visual Studio
+.vs/
+.vscode/
+*.sln.iml
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+dist/
+
+# Dependencies
+packages/
+.nuget/
+
+# Entity Framework
+*.db
+*.db-shm
+*.db-wal
+
+# Environment files
+.env
+.env.local
+
+# macOS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# Docker volumes
+sqlserver_data/
+
+# Node modules (if using npm/webpack)
+node_modules/
+package-lock.json
+yarn.lock

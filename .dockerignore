@@ -1,0 +1,15 @@
+**/.git
+**/.gitignore
+**/.vs
+**/.vscode
+**/bin
+**/obj
+**/dist
+**/.env
+**/.env.local
+**/node_modules
+**/.DS_Store
+**/Thumbs.db
+**/.idea
+**/*.swp
+**/*.swo
